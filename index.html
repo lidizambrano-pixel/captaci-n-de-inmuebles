@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexLinks - Directorio Premium</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-globes">
+        <div class="globe globe-1"></div>
+        <div class="globe globe-2"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-link"></i> Nex<span>Links</span>
+            </div>
+            <button id="addLinkBtn" class="btn-primary">
+                <i class="fa-solid fa-plus"></i> Nuevo Enlace
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Explora los mejores <br><span class="gradient-text">Recursos Web</span></h1>
+            <p>Una colección curada de enlaces para potenciar tu productividad.</p>
+        </section>
+
+        <!-- Category Filters -->
+        <nav class="category-nav" id="categoryNav">
+            <button class="cat-btn active" data-category="all">Todos</button>
+            <!-- Categories injected by JS -->
+        </nav>
+
+        <!-- Links Grid -->
+        <div class="links-grid" id="linksGrid">
+            <!-- Link Cards injected by JS -->
+            <div class="loading-spinner">
+                <i class="fa-solid fa-spinner fa-spin"></i> Cargando...
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for Adding Link -->
+    <div id="addLinkModal" class="modal-overlay">
+        <div class="modal-glass">
+            <div class="modal-header">
+                <h2 id="modalTitle">Registrar nuevo recurso</h2>
+                <button id="closeModal" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="addLinkForm">
+                <div class="form-group">
+                    <label for="title">Título</label>
+                    <input type="text" id="title" placeholder="Ej. Documentación MDN" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="url">URL</label>
+                    <input type="url" id="url" placeholder="https://..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Categoría</label>
+                    <div class="select-wrapper">
+                        <select id="category" required>
+                            <option value="" disabled selected>Selecciona una categoría</option>
+                            <!-- Options injected by JS -->
+                        </select>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Descripción (Opcional)</label>
+                    <textarea id="description" rows="3" placeholder="Breve descripción del recurso..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Guardar Enlace <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+{
+  "categories": [
+    "Desarrollo",
+    "Diseño",
+    "Noticias",
+    "Herramientas",
+    "Inteligencia Artificial"
+  ],
+  "links": [
+    {
+      "id": 1699900001,
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org",
+      "category": "Desarrollo",
+      "description": "Recursos para desarrolladores web de Mozilla."
+    },
+    {
+      "id": 1699900002,
+      "title": "Dribbble",
+      "url": "https://dribbble.com",
+      "category": "Diseño",
+      "description": "Comunidad para compartir trabajos de diseño gráfico."
+    },
+    {
+      "id": 1699900003,
+      "title": "TechCrunch",
+      "url": "https://techcrunch.com",
+      "category": "Noticias",
+      "description": "Las últimas noticias sobre tecnología y startups."
+    },
+    {
+      "id": 1699900004,
+      "title": "ChatGPT",
+      "url": "https://chat.openai.com",
+      "category": "Inteligencia Artificial",
+      "description": "Modelo de lenguaje avanzado desarrollado por OpenAI."
+    }
+  ]
+}
